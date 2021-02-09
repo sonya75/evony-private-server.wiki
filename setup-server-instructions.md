@@ -10,7 +10,7 @@ sudo apt-get install -y build-essential cmake git mysql-client libmysqlclient-de
 sudo apt-get install software-properties-common
 
 git clone -b dev https://github.com/sonya75/evony-private-server.git
-(will need a gitlab account,,,,, will need username and password)
+
 
 sudo add-apt-repository ppa:ubuntu-toolchain-r/test
 
